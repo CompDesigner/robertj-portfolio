@@ -747,6 +747,16 @@ html{
     color: white;
 }
 
+.pro-doc-content li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 0.5rem;
+}
+
+.pro-doc-content li a:hover {
+    color: rgb(162, 0, 162);;
+}
+
 .pro-bot {
     margin: 2rem clamp(1rem, 10vw, 20rem);
     background-color: rgb(66, 29, 159);
