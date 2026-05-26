@@ -29,11 +29,10 @@
                     <div class="pro-textbox-inner">
                         <h2>Seizure Detection</h2>
                         <p>A project that focuses on detection of epileptic seizures using computer vision
-                            to differentiate between potiental seizure and actual seizure. The program uses video from
-                            a webcam and with the use of MediaPipe landmarking it detects the irises of the eyes.
-                            The program then tracks the movement of the irises and if that motion is below or
-                            above a certain threshold then it will determine if the person is having a seizure
-                            or if the person is having a potential seizure.
+                            to differentiate between normal, suspicious and high risk of a seizure. The program uses video from
+                            a webcam and with the use of MediaPipe landmarking it detects the irises and outter edge of the eyes.
+                            The program then tracks the movement of the irises. It utilizes mathematical equations such as EAR,
+                            IED, velocity and gaze estimation to determine risk score.
                         </p>
                     </div>
                 </div>
@@ -57,8 +56,8 @@
                 <div class="pro-textbox2">
                     <h2>Demo</h2>
                     <p>The video demonstrates the seizure detection system in action. It shows
-                        how the system processes video input and determines whether a seizure is 
-                        occurring based on the movement of the irises. 
+                        how the system processes video input and determines the risk of a seizure 
+                        based on the movement of the irises. 
                     </p>
                 </div>
             </div>
@@ -70,7 +69,9 @@
                 <div class="pro-gallery-sec">
                     <div class="pro-gallery">
                         <img src="images/seizer-det/localization.png">
-                        <img src="images/seizer-det/thresholds.png">
+                        <img src="images/seizer-det/ear.png">
+                        <img src="images/seizer-det/ied.png">
+                        <img src="images/seizer-det/risk.png">
                     </div>
                 </div>
             </div>

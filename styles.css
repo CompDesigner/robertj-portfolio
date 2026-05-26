@@ -423,6 +423,15 @@ html{
     font-size: clamp(0.9rem, 1.2vw, 1.1rem);
 }
 
+.bot-lbox {
+    grid-column: 1;
+    grid-row: 2;
+    border-radius: 8px;
+    padding: 10rem;
+    color: white;
+    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+}
+
 .bot-rbox {
     grid-column: 2;
     grid-row: 2;
@@ -754,7 +763,7 @@ html{
 }
 
 .pro-doc-content li a:hover {
-    color: rgb(162, 0, 162);;
+    color: rgb(162, 0, 162);
 }
 
 .pro-bot {
