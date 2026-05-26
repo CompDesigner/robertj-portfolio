@@ -261,8 +261,11 @@ nav {
     font-size: 1.5rem;
     line-height: 1.2;
     max-width: 75%;
+    height: 100%;
     word-wrap: break-word;
     color: white;
+    border-radius: 8px;
+    background-color: rgba(63, 20, 172, 0.7);
 }
 
 .main-txt h1{
