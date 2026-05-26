@@ -185,6 +185,10 @@ nav {
     pointer-events: auto;
 }
 
+.social-links li {
+    width: 100%;
+}
+
 .social-links a {
     display: block;
     padding: 1rem;
@@ -193,7 +197,7 @@ nav {
     transition: background 0.3s ease;
 }
 
-.social-links a:hover {
+.social-links li:hover {
     background: rgb(85, 0, 120);
 }
 
