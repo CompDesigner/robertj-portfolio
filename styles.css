@@ -442,6 +442,20 @@ html{
     font-size: clamp(0.9rem, 1.2vw, 1.1rem);
 }
 
+.bot-lbox.images{
+    position: relative;
+    justify-self: center;
+}
+
+.bot-lbox.images img{
+    width: 350px;
+    height: auto;
+    margin-left: -2rem;
+    border-radius: 16px;
+    object-fit: cover;
+    color: white;
+}
+
 /*----------------------------------------------------------------------------------------------------------*/
 /*Project page setup*/
 .project-contentbox {
