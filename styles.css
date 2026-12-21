@@ -442,18 +442,38 @@ html{
     font-size: clamp(0.9rem, 1.2vw, 1.1rem);
 }
 
-.bot-lbox.images{
+.bot-lbox .images {
     position: relative;
-    display: flex;
-    justify-content: flex-start;
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    margin: 0 auto;
 }
 
-.bot-lbox.images img{
-    width: 20px;
-    height: 15px;
-    border-radius: 16px;
-    color: white;
+.bot-lbox .images img {
+    position: absolute;
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
 }
+
+.bot-lbox .img-left {
+    top: 25px;
+    left: 80px;
+    transform: rotate(13deg);
+    z-index: 1;
+}
+
+.bot-lbox .img-right {
+    top: 25px;
+    right: 80px;
+    transform: rotate(-13deg);
+    z-index: 2;
+}
+
 
 /*----------------------------------------------------------------------------------------------------------*/
 /*Project page setup*/
