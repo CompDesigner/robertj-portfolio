@@ -444,15 +444,14 @@ html{
 
 .bot-lbox.images{
     position: relative;
-    justify-self: center;
+    display: flex;
+    justify-content: flex-start;
 }
 
 .bot-lbox.images img{
-    width: 350px;
-    height: auto;
-    margin-left: -2rem;
+    width: 20px;
+    height: 15px;
     border-radius: 16px;
-    object-fit: cover;
     color: white;
 }
 
