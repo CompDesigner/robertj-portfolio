@@ -10,6 +10,12 @@ function toggleSection(header){
     }
 }
 
+function toggleText (id, button){
+    const text = document.getElementById(id);
+    text.classList.toggle("expanded");
+    button.classList.toggle("active"); 
+}
+
 function openLightbox(src){
     const overlay = document.createElement("div");
     overlay.id = "lightbox-overlay";
